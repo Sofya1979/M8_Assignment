@@ -1,0 +1,9 @@
+ .card           {border: 1px solid black;}
+        output          {font-size: 0.6em;}
+.deleteButton {
+  background-color: red;
+  color: white; 
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
